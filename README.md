@@ -88,3 +88,8 @@ docker run -p 8501:8501 amr-dashboard
 ```
 
 Then open http://localhost:8501 (add `?example=1` for the example patient).
+
+## My Contribution
+- Built the Logistic Regression model
+- Added SHAP explainability
+- Built the antibiotic recommendation component
